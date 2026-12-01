@@ -10,3 +10,13 @@ In this repo I upload my solutions of the [Advent of Code challenge](https://adv
 
 
 ### ----- 2022 -----
+
+### ----- 2023 -----
+
+### ----- 2024 -----
+
+### ----- 2025 -----
+
+### ----- 2026 -----
+
+Rust!

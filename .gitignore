@@ -8,3 +8,5 @@ temp/
 d09_gif/
 d12_gif/
 
+target/
+.DS_Store
