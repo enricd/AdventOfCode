@@ -8,5 +8,8 @@ temp/
 d09_gif/
 d12_gif/
 
+gene_data/
+
 target/
 .DS_Store
+
