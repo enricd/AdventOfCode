@@ -13,3 +13,4 @@ cargo new y_2026
 
 cargo run --bin day01
 cargo run --release --bin day01   # for the slower puzzles later on
+
